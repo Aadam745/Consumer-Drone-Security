@@ -2,10 +2,6 @@
 
 Findings from a group of 4 university students from MacEwan. Investigated the security behind consumer drones' wireless communication technology. Scripts are not included, only pseudo-code for clarity.
 
-> **CMPT 480 AS01 — Computer Network Security**
-> Authors: Aadam Stalker, Abdullah Elhuseyin, Adam Saulat, Fortune Nzobigeza
-> Course Instructor: Dr. Calin Anton
-
 ---
 
 ## Introduction
